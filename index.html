@@ -1,50 +1,58 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>تاها بلدرچین</title>
-  <style>
-    * { box-sizing: border-box; }
-    html, body { margin: 0; min-height: 100%; }
-    body {
-      min-height: 100vh;
-      background: #fff7dc;
-      color: #251b12;
-      font-family: Tahoma, Arial, sans-serif;
-      overflow-wrap: anywhere;
-    }
-    main {
-      min-height: 100vh;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-      align-content: space-around;
-      justify-items: center;
-      gap: 18px;
-      padding: 22px;
-    }
-    span {
-      font-size: clamp(24px, 5vw, 48px);
-      font-weight: 900;
-      text-align: center;
-      padding: 12px 18px;
-      border: 3px dashed #9a5b18;
-      border-radius: 18px;
-      background: #ffe6a3;
-      transform: rotate(var(--tilt));
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>طاها کونی 🌈</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Tahoma,Arial,sans-serif}
+body{
+  min-height:100vh;
+  background:radial-gradient(circle at 20% 20%,#fff 0 2px,transparent 3px),
+             linear-gradient(135deg,#fff0f7,#eef6ff 48%,#fff7dc);
+  background-size:34px 34px,auto;
+}
+main{
+  min-height:100vh;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(175px,1fr));
+  align-content:space-around;
+  justify-items:center;
+  gap:20px;
+  padding:24px;
+}
+span{
+  display:inline-block;
+  font-size:clamp(25px,5vw,49px);
+  font-weight:1000;
+  text-align:center;
+  padding:13px 17px;
+  border-radius:20px;
+  background:linear-gradient(90deg,#ff1744,#ff9100,#ffea00,#00c853,#00b0ff,#651fff,#f500a8);
+  background-size:300% 100%;
+  color:transparent;
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-stroke:1px rgba(80,40,100,.12);
+  filter:drop-shadow(2px 3px 2px #0002);
+  animation:rainbow 4s linear infinite;
+  transform:rotate(var(--tilt));
+}
+@keyframes rainbow{to{background-position:300% 0}}
+@media(prefers-reduced-motion:reduce){span{animation:none}}
+</style>
 </head>
 <body>
-  <main id="wall"></main>
-  <script>
-    const wall = document.getElementById('wall');
-    for (let i = 0; i < 80; i++) {
-      const item = document.createElement('span');
-      item.textContent = 'تاها بلدرچین';
-      item.style.setProperty('--tilt', `${(i % 5 - 2) * 2}deg`);
-      wall.appendChild(item);
-    }
-  </script>
+<main id="wall"></main>
+<script>
+const wall=document.getElementById('wall');
+for(let i=0;i<80;i++){
+ const item=document.createElement('span');
+ item.textContent='طاها کونی';
+ item.style.setProperty('--tilt',`${(i%5-2)*2}deg`);
+ wall.appendChild(item);
+}
+</script>
 </body>
 </html>
