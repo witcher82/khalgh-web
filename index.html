@@ -1,105 +1,50 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>خلق وب | طراحی و خلق سایت</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#090910;color:#fff;font-family:Tahoma,sans-serif;line-height:2}
-header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-.logo{font-size:27px;font-weight:bold;color:#c4a5fd}
-nav a{color:#ddd;text-decoration:none;margin:8px}
-.hero{padding:90px 8%;background:radial-gradient(circle at 80%,#402064,#090910 65%)}
-h1{font-size:clamp(32px,6vw,58px);line-height:1.5}
-h1 span{color:#c4a5fd}
-p{color:#bbb}
-.btn{display:inline-block;background:linear-gradient(90deg,#a78bfa,#e879f9);color:#160d24;padding:12px 25px;border-radius:12px;text-decoration:none;font-weight:bold}
-section{padding:55px 8%}
-h2{font-size:30px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.card{background:#191827;border:1px solid #ffffff20;border-radius:18px;padding:23px}
-.card h3{color:#c4a5fd}
-.sample1{background:linear-gradient(130deg,#54258a,#191827)}
-.sample2{background:linear-gradient(130deg,#922b61,#191827)}
-.sample3{background:linear-gradient(130deg,#176078,#191827)}
-form{background:#191827;padding:24px;border-radius:18px}
-input,select,textarea{width:100%;padding:13px;margin:8px 0 18px;border-radius:9px;border:1px solid #555;background:#0d0c16;color:white;font:inherit}
-button{border:0;cursor:pointer;font:inherit}
-footer{text-align:center;padding:30px;border-top:1px solid #333;color:#aaa}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تاها بلدرچین</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      min-height: 100vh;
+      background: #fff7dc;
+      color: #251b12;
+      font-family: Tahoma, Arial, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    main {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      align-content: space-around;
+      justify-items: center;
+      gap: 18px;
+      padding: 22px;
+    }
+    span {
+      font-size: clamp(24px, 5vw, 48px);
+      font-weight: 900;
+      text-align: center;
+      padding: 12px 18px;
+      border: 3px dashed #9a5b18;
+      border-radius: 18px;
+      background: #ffe6a3;
+      transform: rotate(var(--tilt));
+    }
+  </style>
 </head>
 <body>
-<header>
-<div class="logo">خلق وب</div>
-<nav>
-<a href="#services">خدمات</a>
-<a href="#samples">نمونه‌طرح‌ها</a>
-<a href="#prices">تعرفه</a>
-<a href="#order">سفارش</a>
-</nav>
-</header>
-<div class="hero">
-<p>از ایده تا حضور آنلاین</p>
-<h1>ایده‌ات رو به یک<br><span>سایت حرفه‌ای</span> تبدیل کن</h1>
-<p>در خلق وب، برای کسب‌وکار و ایده‌ات یک تجربه آنلاین جذاب طراحی می‌کنیم.</p>
-<a class="btn" href="#order">شروع سفارش</a>
-</div>
-<section id="services">
-<h2>خدمات خلق وب</h2>
-<div class="cards">
-<div class="card"><h3>طراحی سایت شرکتی</h3><p>معرفی حرفه‌ای کسب‌وکار و خدمات شما.</p></div>
-<div class="card"><h3>طراحی فروشگاه</h3><p>نمایش محصولات با چیدمان جذاب و ساده.</p></div>
-<div class="card"><h3>سایت شخصی</h3><p>نمایش مهارت‌ها، رزومه و نمونه‌کارها.</p></div>
-</div>
-</section>
-<section id="samples">
-<h2>نمونه‌طرح‌ها</h2>
-<p>این طرح‌ها مفهومی و نمایشی هستند، نه پروژه‌های واقعی مشتریان.</p>
-<div class="cards">
-<div class="card sample1"><h3>استودیو خلاق</h3><p>طراحی مینیمال برای برندها</p></div>
-<div class="card sample2"><h3>فروشگاه آنلاین</h3><p>نمایش جذاب محصولات</p></div>
-<div class="card sample3"><h3>پرتفولیو شخصی</h3><p>خانه آنلاین مهارت‌های شما</p></div>
-</div>
-</section>
-<section id="prices">
-<h2>تعرفه طراحی سایت</h2>
-<div class="cards">
-<div class="card"><h3>پایه</h3><p>برای معرفی ساده</p><b>قیمت توافقی</b></div>
-<div class="card"><h3>حرفه‌ای</h3><p>برای کسب‌وکارهای در حال رشد</p><b>قیمت توافقی</b></div>
-<div class="card"><h3>اختصاصی</h3><p>برای امکانات ویژه</p><b>قیمت توافقی</b></div>
-</div>
-</section>
-<section id="order">
-<h2>درخواست طراحی سایت</h2>
-<p>اطلاعاتت رو وارد کن تا پیام سفارش آماده بشه.</p>
-<form id="orderForm">
-<label>نام شما</label>
-<input name="name" required placeholder="نام و نام خانوادگی">
-<label>راه ارتباطی</label>
-<input name="contact" required placeholder="آیدی تلگرام یا شماره تماس">
-<label>نوع سایت</label>
-<select name="type">
-<option>شرکتی</option><option>فروشگاهی</option><option>شخصی</option><option>سایر</option>
-</select>
-<label>توضیحات پروژه</label>
-<textarea name="details" rows="4" placeholder="توضیحات سفارش"></textarea>
-<button class="btn" type="submit">ارسال درخواست</button>
-<p id="result"></p>
-</form>
-<p>تلگرام: <a href="https://t.me/WALTOONNN">@WALTOONNN</a></p>
-</section>
-<footer>خلق وب | طراحی و خلق سایت</footer>
-<script>
-document.getElementById('orderForm').addEventListener('submit',async function(e){
-e.preventDefault();
-const f=new FormData(this);
-const msg='سلام، درخواست طراحی سایت دارم.\nنام: '+f.get('name')+'\nراه ارتباطی: '+f.get('contact')+'\nنوع سایت: '+f.get('type')+'\nتوضیحات: '+f.get('details');
-try{await navigator.clipboard.writeText(msg);document.getElementById('result').textContent='پیام کپی شد؛ در تلگرام جای‌گذاری و ارسالش کن.';}
-catch{document.getElementById('result').textContent='تلگرام باز می‌شود؛ اطلاعات فرم را آنجا ارسال کن.';}
-window.open('https://t.me/WALTOONNN','_blank');
-});
-</script>
+  <main id="wall"></main>
+  <script>
+    const wall = document.getElementById('wall');
+    for (let i = 0; i < 80; i++) {
+      const item = document.createElement('span');
+      item.textContent = 'تاها بلدرچین';
+      item.style.setProperty('--tilt', `${(i % 5 - 2) * 2}deg`);
+      wall.appendChild(item);
+    }
+  </script>
 </body>
 </html>
